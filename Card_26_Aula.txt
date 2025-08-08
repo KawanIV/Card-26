@@ -1,0 +1,166 @@
+reflog
+
+0aef36e HEAD@{0}: checkout: moving from t to main
+0aef36e HEAD@{1}: checkout: moving from main to t
+0aef36e HEAD@{2}: checkout: moving from branch2 to main
+270d4f4 HEAD@{3}: checkout: moving from teste to branch2
+eefef64 HEAD@{4}: checkout: moving from main to teste
+0aef36e HEAD@{5}: checkout: moving from teste to main
+eefef64 HEAD@{6}: checkout: moving from branch2 to teste
+270d4f4 HEAD@{7}: checkout: moving from main to branch2
+0aef36e HEAD@{8}: rebase (finish): returning to refs/heads/main
+0aef36e HEAD@{9}: rebase (pick): original2
+270d4f4 HEAD@{10}: rebase (start): checkout branch2
+669856a HEAD@{11}: commit: original2
+8deaa8e HEAD@{12}: checkout: moving from branch2 to main
+270d4f4 HEAD@{13}: commit: fake1
+8deaa8e HEAD@{14}: checkout: moving from main to branch2
+8deaa8e HEAD@{15}: commit: original1
+fb58d9c HEAD@{16}: merge teste: Merge made by the 'ort' strategy.
+a1d6b9e HEAD@{17}: checkout: moving from teste to main
+eefef64 HEAD@{18}: checkout: moving from main to teste
+a1d6b9e HEAD@{19}: commit: commit original
+4102f06 HEAD@{20}: checkout: moving from teste to main
+eefef64 HEAD@{21}: checkout: moving from main to teste
+4102f06 HEAD@{22}: checkout: moving from teste to main
+eefef64 HEAD@{23}: commit: arquivo2
+4102f06 HEAD@{24}: checkout: moving from main to teste
+4102f06 HEAD@{25}: checkout: moving from testing to main
+4102f06 HEAD@{26}: checkout: moving from main to testing
+4102f06 HEAD@{27}: checkout: moving from testing to main
+4102f06 HEAD@{28}: checkout: moving from main to testing
+4102f06 HEAD@{29}: commit: testes2
+10a5381 HEAD@{30}: commit: testes
+bddc274 HEAD@{31}: Branch: renamed refs/heads/main to refs/heads/main
+bddc274 HEAD@{33}: commit: testes
+aa409b4 HEAD@{34}: Branch: renamed refs/heads/main to refs/heads/main
+aa409b4 HEAD@{36}: commit (initial): Initial commit
+
+--------------------------///////////-------------------------------------////////////////-------------------------
+log
+
+commit 0aef36e5573f65ad52d67a76b7459ae0d55388c1
+Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+Date:   Mon Jul 7 01:13:27 2025 -0300
+
+    original2
+
+commit 270d4f4243d9e5badb8c98c1da6f10d4f772345f
+Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+Date:   Mon Jul 7 01:10:42 2025 -0300
+
+    fake1
+
+commit 8deaa8ebd4207c16c4e98a206aab3a5773dca7b4
+Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+Date:   Mon Jul 7 01:08:27 2025 -0300
+
+    original1
+
+commit fb58d9c499fbe7202a4ab975be6357c21c7885b7
+Merge: a1d6b9e eefef64
+Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+Date:   Sat Jul 5 01:18:17 2025 -0300
+
+    Merge branch 'teste'
+
+commit a1d6b9efaf7d0249f19a1d02d7d35a52a68132ab
+Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+Date:   Sat Jul 5 01:16:51 2025 -0300
+
+    commit original
+
+commit eefef642fd9a447065b5dcba6a2a730019481b36
+Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+Date:   Wed Jul 2 13:37:33 2025 -0300
+
+    arquivo2
+
+commit 4102f067236aa36fbd932809c0111d4b34eab9ef
+Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+Date:   Thu Jun 5 12:23:25 2025 -0300
+
+    testes2
+
+commit 10a53815b2ee6d17cf86a2feb6ec346901ca2c57
+Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+Date:   Thu Jun 5 11:29:46 2025 -0300
+
+    testes
+
+commit bddc274123a256ed024247cc1afc7e59ece7ff44
+Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+Date:   Thu Jun 5 11:25:42 2025 -0300
+
+    testes
+
+commit aa409b4efeeffe1a2120a416b04fad9a925d8847
+Author: KawanIV <kawan.antonio.machado@gmail.com>
+Date:   Tue May 20 20:46:23 2025 -0300
+
+    Initial commit
+
+
+------------------------------------/////////////////-----------------------------------------------///////////////----------------------------------
+graph
+
+* commit 0aef36e5573f65ad52d67a76b7459ae0d55388c1
+| Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+| Date:   Mon Jul 7 01:13:27 2025 -0300
+| 
+|     original2
+| 
+* commit 270d4f4243d9e5badb8c98c1da6f10d4f772345f
+| Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+| Date:   Mon Jul 7 01:10:42 2025 -0300
+| 
+|     fake1
+| 
+* commit 8deaa8ebd4207c16c4e98a206aab3a5773dca7b4
+| Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+| Date:   Mon Jul 7 01:08:27 2025 -0300
+| 
+|     original1
+|   
+*   commit fb58d9c499fbe7202a4ab975be6357c21c7885b7
+|\  Merge: a1d6b9e eefef64
+| | Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+| | Date:   Sat Jul 5 01:18:17 2025 -0300
+| | 
+| |     Merge branch 'teste'
+| | 
+| * commit eefef642fd9a447065b5dcba6a2a730019481b36
+| | Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+| | Date:   Wed Jul 2 13:37:33 2025 -0300
+| | 
+| |     arquivo2
+| | 
+* | commit a1d6b9efaf7d0249f19a1d02d7d35a52a68132ab
+|/  Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+|   Date:   Sat Jul 5 01:16:51 2025 -0300
+|   
+|       commit original
+| 
+* commit 4102f067236aa36fbd932809c0111d4b34eab9ef
+| Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+| Date:   Thu Jun 5 12:23:25 2025 -0300
+| 
+|     testes2
+| 
+* commit 10a53815b2ee6d17cf86a2feb6ec346901ca2c57
+| Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+| Date:   Thu Jun 5 11:29:46 2025 -0300
+| 
+|     testes
+| 
+* commit bddc274123a256ed024247cc1afc7e59ece7ff44
+| Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+| Date:   Thu Jun 5 11:25:42 2025 -0300
+| 
+|     testes
+| 
+* commit aa409b4efeeffe1a2120a416b04fad9a925d8847
+  Author: KawanIV <kawan.antonio.machado@gmail.com>
+  Date:   Tue May 20 20:46:23 2025 -0300
+  
+      Initial commit

@@ -1,0 +1,42 @@
+Git e GitHub para iniciantes
+
+1. Entendendo o que é Git e GitHub - OK
+
+1  🎥 Introdução - ok
+2  🎥 Controle de Versão - ok
+3  🎥 História do Git - ok
+4  🎥 O que é o Github - OK
+
+2. Configurando o Git - OK
+
+5  🎥 Instalando o Git - OK
+6  🎥 Configuração inicial do Git - OK
+
+3. Essencial do Git
+
+7  🎥 Inicializando um repositório - ok
+8  🎥 Usando o editor do terminal - ok
+9  🎥 O ciclo de vida dos status de seus arquivos - ok
+10 🎥 Visualizando logs - ok
+11 🎥 Visualizando o diff - ok
+12 🎥 Desfazendo coisas - ok
+
+4. Repositórios Remotos
+
+13 🎥 Criando um repositório no Github - ok
+14 🎥 Criando e Adicionando uma chave SSH - ok
+15 🎥 Ligando repositório local a um remoto - ok
+16 🎥 Enviando mudanças para um repositório remoto - ok
+17 🎥 Clonando repositórios remotos - ok
+18 🎥 Fazendo fork de um projeto - ok
+
+5. Ramificação (Branch)
+
+19 🎥 O que é um branch e por que usar - ok
+20 🎥 Criando um branch - ok
+21 🎥 Movendo e deletando branches - ok
+22 🎥 Entendendo o Merge - ok
+23 🎥 Entendendo o Rebase - ok
+24 🎥 Merge e Rebase na prática - ok
+
+github desktop - https://www.youtube.com/watch?v=Fj3gtbaF8WA ok

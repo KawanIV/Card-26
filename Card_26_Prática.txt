@@ -1,0 +1,193 @@
+13d1758 HEAD@{0}: Branch: renamed refs/heads/programa to refs/heads/main
+13d1758 HEAD@{2}: commit: altera├º├Áes
+ea38275 HEAD@{3}: checkout: moving from master to programa
+ea38275 HEAD@{4}: checkout: moving from master to master
+ea38275 HEAD@{5}: commit: C├│digos ajustados
+73a3f9f HEAD@{6}: clone: from github.com:gui3g/pj.in.estoque.processos.git
+
+--------------------------///////////-------------------------------------////////////////-------------------------
+log
+
+commit 13d1758faaf41be9e8a2a5894af9d142dff57785
+Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+Date:   Tue Jun 24 20:44:09 2025 -0300
+
+    altera├º├Áes
+
+commit ea3827501f90341f7d956f8a1a2c6a25cd30931c
+Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+Date:   Tue Jun 24 20:27:09 2025 -0300
+
+    C├│digos ajustados
+
+commit 73a3f9fc566601327cfa30715a657d4a76a30795
+Author: gui3g <gui3g@live.com>
+Date:   Tue Jun 24 09:53:34 2025 -0300
+
+    Adiciona arquivo batch para facilitar execu├º├úo do projeto por novos usu├írios
+
+commit 0f48d0605cd105fb90ca0751813484d084de2259
+Author: Guilherme <guilherme@example.com>
+Date:   Tue Jun 10 17:54:05 2025 -0300
+
+    Incluindo todos os arquivos do projeto no Git
+
+commit 72083504a62e8a8e4cb8b693543bf1a0a1b929a1
+Author: Guilherme <guilherme@example.com>
+Date:   Tue Jun 10 17:49:08 2025 -0300
+
+    Incluindo o arquivo de banco de dados sistema_apontamento.db no reposit├│rio Git
+
+commit 70237ae31d114587f94c8ad1b4498cea72b69880
+Author: Guilherme <guilherme@example.com>
+Date:   Tue Jun 10 17:10:53 2025 -0300
+
+    Adi├º├úo de arquivos utilit├írios: scripts de cria├º├úo de usu├írios, diagn├│stico de login, testes e atualiza├º├úo do script de inicializa├º├úo do banco de dados
+
+commit 122871b4e83002a3dbd4777f5a9893d4c778bd7b
+Author: Guilherme <guilherme@example.com>
+Date:   Tue Jun 10 17:08:45 2025 -0300
+
+    Implementa├º├úo do gerenciamento de m├íquinas e integra├º├úo com fases de produ├º├úo: - Adi├º├úo de funcionalidades para associar m├íquinas a fases - Gera├º├úo e leitura de QR codes para m├íquinas - Integra├º├úo com o sistema de apontamento para registro de m├íquina utilizada - Atualiza├º├úo da interface do operador com visualiza├º├úo de pr├│ximos passos e m├íquinas
+
+commit 02d8010f2170ff86219b5acc890a813d538855d3
+Author: Guilherme <guilherme@example.com>
+Date:   Tue Jun 10 13:37:56 2025 -0300
+
+    Implementa├º├úo da gest├úo de m├íquinas com QR codes e indica├º├úo de pr├│ximos passos para operadores
+
+commit 8a882ce2a1b021d30dbed8bdd185b3e142fb439e
+Author: Guilherme <guilherme@example.com>
+Date:   Tue Jun 10 11:48:59 2025 -0300
+
+    Implementa├º├úo da tela de usu├írios e padroniza├º├úo do menu de navega├º├úo em todas as p├íginas administrativas
+
+commit 2c28a04e39c738a1b1209ec9ead02c35dd19731e
+Author: Guilherme <guilherme@example.com>
+Date:   Tue Jun 10 10:14:17 2025 -0300
+
+    Implementa├º├úo completa das telas de Fases e Lotes: - Adicionadas novas rotas em main.py para fases e lotes - Implementa├º├úo completa do phases.js com gerenciamento de checklist - Implementa├º├úo completa do batches.js para gerenciamento de lotes - Templates HTML para phases.html e batches.html - Simplifica├º├úo do menu de navega├º├úo
+
+commit 8d39134bd428b4aa91f3dd43da8dc238ba1c5477
+Author: Cascade Assistant <dummy@example.com>
+Date:   Tue Jun 3 11:56:41 2025 -0300
+
+    Corrigido erro de UNIQUE constraint na reutiliza├º├úo de c├│digos de produtos
+
+commit 1f684a22f509d42290b5601a986533001c25e397
+Author: Cascade Assistant <dummy@example.com>
+Date:   Tue Jun 3 11:51:03 2025 -0300
+
+    Simplifica├º├úo da navega├º├úo de produtos e corre├º├úo na valida├º├úo de reutiliza├º├úo de c├│digos de produtos exclu├¡dos
+
+commit c39307c91f74886ccddb60f61da693962ee2ee17
+Author: Cascade Assistant <dummy@example.com>
+Date:   Tue Jun 3 11:00:12 2025 -0300
+
+    ajuste_produtos
+
+commit 28231379102cc9a5a4d40d71417b0aa3ec1d8b4e
+Author: Cascade Assistant <dummy@example.com>
+Date:   Tue Jun 3 10:52:56 2025 -0300
+
+    comit
+
+commit 922038d16e54702f95b94fa545cf7e22faa875a6
+Author: Guilherme <gui3g@live.com>
+Date:   Mon May 12 19:38:29 2025 -0300
+
+    Commit inicial
+
+------------------------------------/////////////////-----------------------------------------------///////////////----------------------------------
+graph
+
+* commit 13d1758faaf41be9e8a2a5894af9d142dff57785
+| Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+| Date:   Tue Jun 24 20:44:09 2025 -0300
+| 
+|     altera├º├Áes
+| 
+* commit ea3827501f90341f7d956f8a1a2c6a25cd30931c
+| Author: Kawan Machado <kawan.antonio.machado@gmail.com>
+| Date:   Tue Jun 24 20:27:09 2025 -0300
+| 
+|     C├│digos ajustados
+| 
+* commit 73a3f9fc566601327cfa30715a657d4a76a30795
+| Author: gui3g <gui3g@live.com>
+| Date:   Tue Jun 24 09:53:34 2025 -0300
+| 
+|     Adiciona arquivo batch para facilitar execu├º├úo do projeto por novos usu├írios
+| 
+* commit 0f48d0605cd105fb90ca0751813484d084de2259
+| Author: Guilherme <guilherme@example.com>
+| Date:   Tue Jun 10 17:54:05 2025 -0300
+| 
+|     Incluindo todos os arquivos do projeto no Git
+| 
+* commit 72083504a62e8a8e4cb8b693543bf1a0a1b929a1
+| Author: Guilherme <guilherme@example.com>
+| Date:   Tue Jun 10 17:49:08 2025 -0300
+| 
+|     Incluindo o arquivo de banco de dados sistema_apontamento.db no reposit├│rio Git
+| 
+* commit 70237ae31d114587f94c8ad1b4498cea72b69880
+| Author: Guilherme <guilherme@example.com>
+| Date:   Tue Jun 10 17:10:53 2025 -0300
+| 
+|     Adi├º├úo de arquivos utilit├írios: scripts de cria├º├úo de usu├írios, diagn├│stico de login, testes e atualiza├º├úo do script de inicializa├º├úo do banco de dados
+| 
+* commit 122871b4e83002a3dbd4777f5a9893d4c778bd7b
+| Author: Guilherme <guilherme@example.com>
+| Date:   Tue Jun 10 17:08:45 2025 -0300
+| 
+|     Implementa├º├úo do gerenciamento de m├íquinas e integra├º├úo com fases de produ├º├úo: - Adi├º├úo de funcionalidades para associar m├íquinas a fases - Gera├º├úo e leitura de QR codes para m├íquinas - Integra├º├úo com o sistema de apontamento para registro de m├íquina utilizada - Atualiza├º├úo da interface do operador com visualiza├º├úo de pr├│ximos passos e m├íquinas
+| 
+* commit 02d8010f2170ff86219b5acc890a813d538855d3
+| Author: Guilherme <guilherme@example.com>
+| Date:   Tue Jun 10 13:37:56 2025 -0300
+| 
+|     Implementa├º├úo da gest├úo de m├íquinas com QR codes e indica├º├úo de pr├│ximos passos para operadores
+| 
+* commit 8a882ce2a1b021d30dbed8bdd185b3e142fb439e
+| Author: Guilherme <guilherme@example.com>
+| Date:   Tue Jun 10 11:48:59 2025 -0300
+| 
+|     Implementa├º├úo da tela de usu├írios e padroniza├º├úo do menu de navega├º├úo em todas as p├íginas administrativas
+| 
+* commit 2c28a04e39c738a1b1209ec9ead02c35dd19731e
+| Author: Guilherme <guilherme@example.com>
+| Date:   Tue Jun 10 10:14:17 2025 -0300
+| 
+|     Implementa├º├úo completa das telas de Fases e Lotes: - Adicionadas novas rotas em main.py para fases e lotes - Implementa├º├úo completa do phases.js com gerenciamento de checklist - Implementa├º├úo completa do batches.js para gerenciamento de lotes - Templates HTML para phases.html e batches.html - Simplifica├º├úo do menu de navega├º├úo
+| 
+* commit 8d39134bd428b4aa91f3dd43da8dc238ba1c5477
+| Author: Cascade Assistant <dummy@example.com>
+| Date:   Tue Jun 3 11:56:41 2025 -0300
+| 
+|     Corrigido erro de UNIQUE constraint na reutiliza├º├úo de c├│digos de produtos
+| 
+* commit 1f684a22f509d42290b5601a986533001c25e397
+| Author: Cascade Assistant <dummy@example.com>
+| Date:   Tue Jun 3 11:51:03 2025 -0300
+| 
+|     Simplifica├º├úo da navega├º├úo de produtos e corre├º├úo na valida├º├úo de reutiliza├º├úo de c├│digos de produtos exclu├¡dos
+| 
+* commit c39307c91f74886ccddb60f61da693962ee2ee17
+| Author: Cascade Assistant <dummy@example.com>
+| Date:   Tue Jun 3 11:00:12 2025 -0300
+| 
+|     ajuste_produtos
+| 
+* commit 28231379102cc9a5a4d40d71417b0aa3ec1d8b4e
+| Author: Cascade Assistant <dummy@example.com>
+| Date:   Tue Jun 3 10:52:56 2025 -0300
+| 
+|     comit
+| 
+* commit 922038d16e54702f95b94fa545cf7e22faa875a6
+  Author: Guilherme <gui3g@live.com>
+  Date:   Mon May 12 19:38:29 2025 -0300
+  
+      Commit inicial
+
